@@ -6,7 +6,9 @@
 
 <p align="center"><strong><a href="https://root-shell.pages.dev/">Play in browser</a></strong> · <a href="https://github.com/anarch10s/RootShell/releases/download/v1.0.0/RootShell-Harbor-1.0.html">Download offline HTML</a> · <a href="#русский">По-русски</a></p>
 
-![The RedArch workstation with the terminal open beside the case evidence](harbor-terminal.png)
+![Harbor 1.0 gameplay: open June’s message, list Ethan’s files, review the first evidence](harbor-demo.gif)
+
+*15 seconds from the opening scene. [Watch the MP4](harbor-demo.mp4) · [Static screenshot](harbor-terminal.png).*
 
 ## The call at 00:28
 
